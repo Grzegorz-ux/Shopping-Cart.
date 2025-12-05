@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #c5c4c4;
+}
+
+.container {
+  background: rgb(164, 158, 158);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input {
+  width: 96%;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+button {
+  padding: 10px;
+  margin: 5px 0;
+  width: 100%;
+  cursor: pointer;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  background: #fafafa;
+  padding: 10px;
+  border-radius: 6px;
+  margin: 5px 0;
+}
+
+.item-controls button {
+  padding: 5px;
+  margin: 0 3px;
+}
+
+#message {
+  color: red;
+  min-height: 20px;
+}
+
+#total {
+  font-weight: bold;
+  margin-top: 15px;
+}
